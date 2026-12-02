@@ -43,5 +43,6 @@ known-first-party = ["caoa_lite", "demo"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "-q"
 filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

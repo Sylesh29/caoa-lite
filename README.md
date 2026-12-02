@@ -24,6 +24,8 @@ make demo                             # http://localhost:8000
 make test                             # 75 tests, about 1 min
 ```
 
+On headless Linux, open3d needs a few system libraries first: `sudo apt-get install -y libegl1 libgl1 libgomp1`.
+
 `make all` writes everything to `runs/<timestamp>-small/` (resolved config, git hash, seed, metrics, checkpoints,
 logs, figures) and mirrors it to `runs/latest/`. It regenerates `REPORT.md` and `docs/figures/`. Without `make`:
 

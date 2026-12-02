@@ -1,0 +1,27 @@
+# GPU config: paper-like point counts and schedules. ModelNet40 is mixed in when present.
+name: full
+seed: 0
+data:
+  n_shapes_per_class: 120
+  n_train: 20000
+  n_test: 2000
+  n_points: 2048
+  n_gt: 2048
+  n_cad: 2048
+  use_modelnet: false   # set true after downloading ModelNet40 (see README)
+completion:
+  epochs: 120
+  gdim: 1024
+  n_coarse: 512
+  hidden: 512
+  widths: [64, 128, 256, 512]
+sem:
+  epochs: 100
+  lr: 0.0001
+ocam:
+  epochs: 150
+  n_points: 1024
+  feat_dim: 512
+  widths: [64, 128, 256, 512]
+eval:
+  seeds: [0, 1, 2]

@@ -1,0 +1,20 @@
+# Same as small, with 25 % more training objects and 10 completion epochs (about 37 min on a laptop CPU).
+# Used in REPORT.md to show how sensitive the ablation is to the training budget.
+name: small_long
+seed: 0
+data:
+  n_shapes_per_class: 40
+  n_train: 2000
+  n_test: 800
+  n_points: 512
+  n_gt: 512
+  n_cad: 512
+completion:
+  epochs: 10
+ocam:
+  epochs: 10
+  n_points: 256
+sem:
+  epochs: 30
+eval:
+  seeds: [0, 1, 2]

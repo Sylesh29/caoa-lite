@@ -1,0 +1,20 @@
+# CPU-friendly config: procedural furniture only, under 30 minutes end to end on a laptop CPU
+# (including dataset generation). Sizes were cut to fit that budget; see README.
+name: small
+seed: 0
+data:
+  n_shapes_per_class: 40
+  n_train: 1600
+  n_test: 800
+  n_points: 512
+  n_gt: 512
+  n_cad: 512
+completion:
+  epochs: 8
+ocam:
+  epochs: 10
+  n_points: 256
+sem:
+  epochs: 30
+eval:
+  seeds: [0, 1, 2]

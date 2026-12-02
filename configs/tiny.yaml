@@ -1,0 +1,30 @@
+# Smoke-test config used by CI and tests: runs the whole pipeline in about a minute.
+name: tiny
+seed: 0
+data:
+  n_shapes_per_class: 6
+  n_train: 96
+  n_test: 48
+  n_points: 256
+  n_gt: 256
+  n_cad: 256
+  max_objects: 5
+completion:
+  epochs: 1
+  gdim: 128
+  widths: [32, 64]
+  n_coarse: 64
+  hidden: 64
+sem:
+  epochs: 1
+  widths: [32, 64]
+ocam:
+  epochs: 1
+  n_points: 128
+  widths: [32, 64]
+  feat_dim: 64
+eval:
+  seeds: [0]
+  bootstrap: 100
+  runtime_objects: 5
+  n_failures: 4
